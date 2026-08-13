@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>SKY TERM NEWS</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- ══ TOP BAR ══ -->
+<div class="topbar">
+	<div class="tb-left">
+		<span class="dot dot-r"></span>
+		<span class="dot dot-y"></span>
+		<span class="dot dot-g"></span>
+		<span class="logo">TERM<span class="logo-sep">://</span>NEWS</span>
+		<span class="ver">v2.4.1</span>
+	</div>
+	<div class="tb-center">
+		<span class="status"><span class="stat-dot"></span> CONNECTED · 21 FEEDS</span>
+	</div>
+	<div class="tb-right">
+		<span class="meta-item">CPU <b id="cpu">04%</b></span>
+		<span class="meta-item">MEM <b id="mem">61%</b></span>
+		<span class="meta-item alert"><b id="alerts">3</b> ALERTS</span>
+		<span class="meta-item time" id="clock">00:00:00</span>
+	</div>
+</div>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker">
+	<span class="tk-label">▲ LIVE</span>
+	<div class="tk-track">
+		<div class="tk-inner" id="ticker">
+			<span class="tk-item"><b class="tk-tag css">CSS</b> Container queries hit baseline support across all major browsers</span>
+			<span class="tk-sep">◆</span>
+			<span class="tk-item"><b class="tk-tag js">JS</b> ECMAScript 2026 adds native Set methods to Array prototype</span>
+			<span class="tk-sep">◆</span>
+			<span class="tk-item"><b class="tk-tag tool">TOOL</b> Vite 7.0 released with 40% faster cold start</span>
+			<span class="tk-sep">◆</span>
+			<span class="tk-item"><b class="tk-tag css">CSS</b> Anchor positioning now stable in Safari 18.4</span>
+			<span class="tk-sep">◆</span>
+			<span class="tk-item"><b class="tk-tag react">REACT</b> React 20 release candidate available for testing</span>
+			<span class="tk-sep">◆</span>
+			<span class="tk-item"><b class="tk-tag perf">PERF</b> INP becomes Core Web Vital metric officially</span>
+			<span class="tk-sep">◆</span>
+		</div>
+	</div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<main class="main">
+
+	<!-- ─── LEFT SIDEBAR ─── -->
+	<aside class="side side-l">
+		<div class="panel">
+			<div class="panel-h">
+				<span>FILTER</span>
+				<span class="pn-num">[F]</span>
+			</div>
+			<ul class="filter-list" id="filters">
+				<li class="active" data-filter="all"><span class="ck">▸</span> ALL <em>21</em></li>
+				<li data-filter="js"><span class="ck">▸</span> JAVASCRIPT <em>20</em></li>
+				<li data-filter="intro"><span class="ck">▸</span> AUTHOR <em>1</em></li>
+			</ul>
+		</div>
+
+		<div class="panel">
+			<div class="panel-h">
+				<span>SORT</span>
+				<span class="pn-num">[S]</span>
+			</div>
+			<ul class="filter-list" id="sorts">
+				<li class="active" data-sort="date"><span class="ck">▸</span> NEWEST</li>
+				<li data-sort="rating"><span class="ck">▸</span> HIGHEST RATED</li>
+				<li data-sort="reads"><span class="ck">▸</span> MOST READ</li>
+				<li data-sort="time"><span class="ck">▸</span> QUICK READS</li>
+			</ul>
+		</div>
+
+		<div class="panel">
+			<div class="panel-h">
+				<span>SHORTCUTS</span>
+				<span class="pn-num">[?]</span>
+			</div>
+			<ul class="kb-list">
+				<li><kbd>J</kbd><kbd>K</kbd> Navigate</li>
+				<li><kbd>O</kbd> Open article</li>
+				<li><kbd>M</kbd> Mark read</li>
+				<li><kbd>/</kbd> Search</li>
+				<li><kbd>R</kbd> Refresh</li>
+			</ul>
+		</div>
+	</aside>
+
+	<!-- ─── FEED ─── -->
+	<section class="feed" id="feed">
+		<!-- Articles rendered by JavaScript -->
+	</section>
+
+	<!-- ─── RIGHT SIDEBAR ─── -->
+	<aside class="side side-r">
+
+		<div class="panel">
+			<div class="panel-h">
+				<span>ACTIVITY · 24H</span>
+				<span class="live-dot"></span>
+			</div>
+			<div class="spark" id="spark">
+				<svg viewBox="0 0 200 60" preserveAspectRatio="none">
+					<polyline id="spark-line" fill="none" stroke="currentColor" stroke-width="1.5" points="" />
+					<polyline id="spark-fill" fill="currentColor" fill-opacity="0.12" stroke="none" points="" />
+				</svg>
+				<div class="spark-meta">
+					<span>PEAK <b>2.4K/hr</b></span>
+					<span>NOW <b id="live-readers">847</b></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="panel">
+			<div class="panel-h">
+				<span>TRENDING</span>
+				<span class="pn-num">[T]</span>
+			</div>
+			<ol class="trend-list">
+				<li><span class="rank">01</span> #event-loop <em>+812%</em></li>
+				<li><span class="rank">02</span> #async-await <em>+689%</em></li>
+				<li><span class="rank">03</span> #closures <em>+556%</em></li>
+				<li><span class="rank">04</span> #promises <em>+487%</em></li>
+				<li><span class="rank">05</span> #this-binding <em>+393%</em></li>
+			</ol>
+		</div>
+
+		<div class="panel">
+			<div class="panel-h">
+				<span>SOURCES</span>
+				<span class="pn-num">[12]</span>
+			</div>
+			<ul class="src-list">
+				<li><span class="bar"><span style="width:100%"></span></span><span>DEEP TECH</span><em>20</em></li>
+				<li><span class="bar"><span style="width:5%"></span></span><span>SKY</span><em>1</em></li>
+			</ul>
+		</div>
+
+		<div class="panel ascii">
+			<pre>
+  ███████╗██╗  ██╗██╗   ██╗
+  ██╔════╝██║ ██╔╝╚██╗ ██╔╝
+  ███████╗█████╔╝  ╚████╔╝ 
+  ╚════██║██╔═██╗   ╚██╔╝  
+  ███████║██║  ██╗   ██║   
+  ╚══════╝╚═╝  ╚═╝   ╚═╝   
+
+  [ SKY · 2026 · NEWS ]
+      </pre>
+		</div>
+	</aside>
+
+</main>
+
+<!-- ══ COMMAND BAR ══ -->
+<div class="cmdbar">
+	<span class="prompt">$</span>
+	<input type="text" id="cmd" placeholder="type a command, search, or press / to focus" spellcheck="false" autocomplete="off">
+	<span class="hint"><kbd>⌘</kbd> <kbd>K</kbd> for palette</span>
+</div>
+
+<!-- ══ SCAN LINES ══ -->
+<div class="scanlines"></div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
